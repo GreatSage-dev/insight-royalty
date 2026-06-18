@@ -1,0 +1,12 @@
+# ==============================================================================
+# Insight Royalty Protocol (IRP) - Dependencies
+# ==============================================================================
+# 
+# This protocol was intentionally developed using Python's native standard library
+# (hashlib, json, time) to ensure zero exterior dependencies, high execution 
+# security, and instant portability across all systems.
+#
+# Requirements:
+# - Python >= 3.8
+#
+# No external pip installations are required to run the demo.
